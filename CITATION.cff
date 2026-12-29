@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the preferred citation below."
+title: "Ad Analytics 2027: How to Measure Advertising in the Age of AI and Anonymity (Free Edition)"
+abstract: "Which numbers in an ad report can move a budget. Free edition: 35 pages, 13 chapters."
+authors:
+  - family-names: Aksanov
+    given-names: Marat
+    orcid: "https://orcid.org/0009-0005-1869-2548"
+    website: "https://aksanov.digital"
+version: "1.0"
+date-released: 2026-12-29
+url: "https://aksanov.digital/en/books/ad-analytics"
+repository-code: "https://github.com/aksanovdgtl-cmyk/ad-analytics-book-en"
+keywords:
+  - advertising analytics
+  - marketing measurement
+  - attribution
+  - incrementality
+  - Google Analytics 4
+  - AI search
+preferred-citation:
+  type: book
+  title: "Ad Analytics 2027: How to Measure Advertising in the Age of AI and Anonymity (Free Edition)"
+  authors:
+    - family-names: Aksanov
+      given-names: Marat
+      orcid: "https://orcid.org/0009-0005-1869-2548"
+  year: 2026
+  edition: "1.0"
+  languages:
+    - en
+  publisher:
+    name: "Marat Aksanov"
+  url: "https://aksanov.digital/en/books/ad-analytics"
