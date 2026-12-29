@@ -1,5 +1,7 @@
 # Ad Analytics 2027: How to Measure Advertising in the Age of AI and Anonymity (Free Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746368.svg)](https://doi.org/10.5281/zenodo.25746368)
+
 ![Cover of Ad Analytics 2027, free edition](cover.png)
 
 Which numbers in an ad report can move a budget when some buyers are anonymous, AI answers take the click, and a model fills in part of your conversions. The free edition is 35 pages: 13 chapters, each with its main idea, a 10-minute check, and a checklist. No registration, no form.
@@ -10,6 +12,7 @@ Author: [Marat Aksanov](https://aksanov.digital/en/about) ([ORCID 0009-0005-1869
 
 - Book page: [aksanov.digital/en/books/ad-analytics](https://aksanov.digital/en/books/ad-analytics)
 - Files: [PDF](https://github.com/aksanovdgtl-cmyk/ad-analytics-book-en/raw/main/ad-analytics-book-en-free-v1.0.pdf), [EPUB](https://github.com/aksanovdgtl-cmyk/ad-analytics-book-en/raw/main/ad-analytics-book-en-free-v1.0.epub)
+- Zenodo: [doi.org/10.5281/zenodo.25746368](https://doi.org/10.5281/zenodo.25746368) (PDF)
 
 ## Free and full editions
 
@@ -45,7 +48,7 @@ You may share this free edition unchanged and in full. To quote it, link to [aks
 
 ## How to cite
 
-Aksanov, M. (2026). *Ad Analytics 2027: How to Measure Advertising in the Age of AI and Anonymity* (Free edition, version 1.0). https://aksanov.digital/en/books/ad-analytics
+Aksanov, M. (2026). *Ad Analytics 2027: How to Measure Advertising in the Age of AI and Anonymity* (Free edition, version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25746368
 
 ## Corrections
 
