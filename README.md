@@ -9,7 +9,7 @@ Author: [Marat Aksanov](https://aksanov.digital/en/about) ([ORCID 0009-0005-1869
 ## Download
 
 - Book page: [aksanov.digital/en/books/ad-analytics](https://aksanov.digital/en/books/ad-analytics)
-- Files: [latest release](https://github.com/aksanovdgtl-cmyk/ad-analytics-book-en/releases/latest) (PDF and EPUB)
+- Files: [PDF](https://github.com/aksanovdgtl-cmyk/ad-analytics-book-en/raw/main/ad-analytics-book-en-free-v1.0.pdf), [EPUB](https://github.com/aksanovdgtl-cmyk/ad-analytics-book-en/raw/main/ad-analytics-book-en-free-v1.0.epub)
 
 ## Free and full editions
 
